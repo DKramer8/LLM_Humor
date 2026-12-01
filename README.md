@@ -5,5 +5,5 @@ Das Projekt führt das kleine Experiment aus der Vorlesung fort und untersucht d
 
 ## Vorgehen
 - Noch nicht für ein LLM entschieden. Gut wäre eigentlich auch ein Vergleich mehrere LLMs
-- Korpus: https://huggingface.co/datasets/Artificial-Unintelligence/flachwitze-de
+- Korpus: https://huggingface.co/datasets/Artificial-Unintelligence/flachwitze-de oder https://github.com/derphilipp/Flachwitze
 - Eine Schwierigkeit bestieht sicherlich darin eine sinnvolle Bewertungsgrundlage zu finden, da das Thema sehr subjektiv ist
