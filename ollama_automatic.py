@@ -1,12 +1,16 @@
 import ollama
 
-model = "qwen2.5vl:3b"
+model = "qwen2.5vl:7b"
 prompt = """
-Analysiere folgenden Text und erstelle
-eine kurze Zusammenfassung:
+Analysiere diesen deutschen Witz.
 
-Python ermöglicht die Automatisierung
-von vielen alltäglichen Aufgaben.
+1. Gibt es ein Wortspiel?
+2. Welches Wort oder welcher Ausdruck ist entscheidend?
+3. Welche unterschiedlichen Bedeutungen hat dieser Ausdruck?
+4. Wie hängen diese Bedeutungen mit der Pointe zusammen?
+
+Witz:
+Egal wie "dicht" du bist, Goethe war Dichter.
 """
 
 def change_model():
