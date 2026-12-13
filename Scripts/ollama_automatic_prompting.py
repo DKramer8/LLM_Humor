@@ -37,10 +37,22 @@ def change_model() -> str:
 
     for model in models.models:
         print(model.model)
+
     m = input()
+    if m not in [model.model for model in models.models]:
+        raise ValueError(f"Unbekannte Modellauswahl: {m}")
     
     return m
 
+def print_response(response) -> None:
+    '''
+    Prints the prompt and the response from the model to the console.
+    '''
+
+    print("\nPrompt:")
+    print(prompt)
+    print("\nAntwort:")
+    print(response.response)
 
 # -------------------------------------------------------------
 # -------------------------------------------------------------
@@ -53,16 +65,17 @@ try:
         model=model,
         prompt=prompt
     )
+
+    print_response(response)
+
 except ollama.ResponseError as e:
     if e.status_code != 404:
         raise
+
     model = change_model()
     response = ollama.generate(
         model=model,
         prompt=prompt
     )
 
-print("\nPrompt:")
-print(prompt)
-print("\nAntwort:")
-print(response.response)
+    print_response(response)
