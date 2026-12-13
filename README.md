@@ -29,6 +29,7 @@ Und für eventuelle englisch-sprachige Witze: https://github.com/CrowdTruth/Shor
 
 Es werden verschiedene Prompts zu jedem Witz einzeln ausgeführt, jeweils ohne vorherigen Kontext. Die Kategorien sind: 
 
+0. Ist es überhaupt ein Witz? (Ja/Nein)
 1. **Erkennung:** Enthält der Witz eine Pointe? (Ja/Nein)
 2. **Lokalisierung:** An welcher Stelle befindet sich die Pointe? (Kurze Textstelle oder Wort)
 3. **Mehrdeutigkeit:** Welche unterschiedlichen Bedeutungen hat das Wort/Textstelle? (Auflistung der Bedeutungen)
